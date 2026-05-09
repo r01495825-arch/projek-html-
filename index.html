@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Misteri Alas Roban</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    background: black;
+    font-family: 'Courier New', monospace;
+    color: white;
+}
+
+/* Background utama */
+.overlay {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.95)),
+    url('https://i.imgur.com/8Km9tLL.jpg') no-repeat center/cover;
+}
+
+/* Gambar jalan horror */
+.gambar {
+    width: 300px;
+    border: 3px solid red;
+    margin-bottom: 20px;
+    box-shadow: 0 0 20px red;
+    animation: glitch 2s infinite;
+}
+
+/* efek horror dikit */
+@keyframes glitch {
+    0% {transform: translate(0);}
+    20% {transform: translate(-2px, 2px);}
+    40% {transform: translate(2px, -2px);}
+    60% {transform: translate(-1px, 1px);}
+    80% {transform: translate(1px, -1px);}
+    100% {transform: translate(0);}
+}
+
+h1 {
+    color: red;
+    font-size: 40px;
+    text-shadow: 0 0 10px red;
+}
+
+p {
+    width: 80%;
+    font-size: 18px;
+}
+
+button {
+    padding: 10px 20px;
+    margin-top: 20px;
+    background: darkred;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: red;
+}
+</style>
+
+</head>
+<body>
+
+<div class="overlay">
+
+    <!-- GANTI GAMBAR DI SINI KALO MAU PAKE PUNYA KAMU -->
+    <img src="misteriAlasroban.jpg" class="gambar">
+
+    <h1>Misteri Alas Roban</h1>
+    <p id="story">Malam itu jalanan Alas Roban gelap gulita...</p>
+    <button onclick="lanjutCerita()">Lanjut Cerita</button>
+</div>
+
+<script>
+let cerita = [
+    "Mobil melaju pelan di tengah hutan Alas Roban...",
+    "Kabut tebal turun perlahan menutup jalan...",
+    "Lampu mobil tiba-tiba berkedip sendiri...",
+    "Di kejauhan terlihat sosok wanita berdiri diam...",
+    "Saat didekati... wajahnya kosong tanpa mata!",
+    "Mobil tiba-tiba mati total...",
+    "Terdengar suara ketukan di kaca belakang...",
+    "Saat kamu menoleh... tidak ada siapa-siapa...",
+    "Tapi di kaca depan... sosok itu sudah duduk di atas mobil...",
+    "Apakah kamu masih berani melanjutkan?"
+];
+https://www.google.com/search?q=gambar+jalan+alas+roban+seram&oq=gambar+jalan+alas+roban+seram&gs_lcrp=EgZjaHJvbWUyBggAEEUYOdIBCDYzOThqMGo3qAIPsAIB&client=ms-android-samsung-ss&sourceid=chrome-mobile&ie=UTF-8#sv=CAMScRoyKhBlLXBwM0wxVnBxX0dES1FNMg5wcDNMMVZwcV9HREtRTToOM3RNc0wwV05wRjBTTE0gBCoxChtfU1BqLWFjRFNITks5NC1FUG1hN3YtUWdfMjgSEGUtcHAzTDFWcHFfR0RLUU0YADABSgQIARACGAcg-eWZjAFKCBACGAEgAigB
+let index = 0;
+
+function lanjutCerita() {
+    if (index < cerita.length) {
+        document.getElementById("story").innerText = cerita[index];
+        index++;
+    } else {
+        alert("Cerita selesai... tapi dia belum pergi 😈");
+    }
+}
+</script>
+
+</body>
+</html>
